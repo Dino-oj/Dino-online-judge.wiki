@@ -14,4 +14,7 @@ El zip debe contener los siguientes elementos:
 * No hay límite en el número de casos, sin embargo recomendamos mantener el tamaño total de los casos por debajo de los 100MB.
 
 Ten en cuenta que entre más casos, mayor tiempo se tomará en evaluar el problema para cada envío y puede causar una mala experiencia en el concurso debido al tiempo de espera en la cola para evaluar, en particular si una solución en la cola da TLE.
+## Zips de ejemplo
+Aquí hay algunos zips de ejemplo que usamos en los tests de omegaUp:
+
 
