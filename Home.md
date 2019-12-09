@@ -5,8 +5,7 @@
 Para subir un problema a omegaup hay que guardar los contenidos en un archivo .ZIP (no .rar, .tar.bz2, .7z, .zx). El nombre del zip no es importante.
 
 El zip debe contener los siguientes elementos:
-## cases/
-* Esta carpeta debe contener todos los casos con extensiones .in y .out. El nombre de cada archivo no importa, pero los nombres deben estar correctamente pareados, por ejemplo: 1.in 1.out, hola.in hola.out.
+* El zip debe contener todos los casos con extensiones .in y .out. No colocarlo en ninguna carpeta. El nombre de cada archivo de preferencia debe ser como el siguiente ejemplo: data1.in data1.out, data2.in data2.out y si hay mas casos enumerar sucesivamente, pero los nombres deben estar correctamente pareados.
 
 * ### El uso del . (punto) para un nombre de caso está prohibido:
 
